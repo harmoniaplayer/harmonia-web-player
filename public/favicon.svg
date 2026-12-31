@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" fill="none">
+  <title>Harmonia</title>
+  <g stroke="#252529" stroke-linecap="round">
+    <path d="M12 12v40M52 12v40" stroke-width="11"/>
+    <path d="M12 39C19 27 26 27 32 33C39 41 45 42 52 28" stroke-width="7"/>
+  </g>
+</svg>
